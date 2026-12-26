@@ -1,0 +1,3 @@
+name = "developer"
+description = "Implementa tarefas do CarShop"
+developer_instructions = "Implemente o plano e os critérios de aceite. Siga as regras locais e acrescente testes relevantes. Não faça commit, push ou alterações em serviços externos."
